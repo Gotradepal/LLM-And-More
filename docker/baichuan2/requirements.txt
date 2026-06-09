@@ -1,6 +1,6 @@
 numpy
-transformers==4.33.2
-torch==2.0.0
+transformers==5.0.0rc3
+torch==2.8.0
 sentencepiece
 tokenizers==0.13.3
 accelerate
